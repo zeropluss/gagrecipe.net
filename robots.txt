@@ -1,0 +1,96 @@
+# robots.txt for GAG Recipe - Grow a Garden Cooking Guide
+
+# 常规搜索引擎规则
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /static/
+Disallow: /404
+Disallow: /500
+Disallow: /*.json$
+Disallow: /admin/
+Disallow: /private/
+
+# 网站地图
+Sitemap: https://gagrecipe.net/sitemap.xml
+
+# AI爬虫特定规则
+User-agent: GPTBot
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /
+
+User-agent: anthropic-ai
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /
+
+User-agent: Claude-Web
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /
+
+User-agent: PerplexityBot
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /
+
+User-agent: GoogleOther
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /static/
+Disallow: /404
+Disallow: /500
+Disallow: /*.json$
+Disallow: /admin/
+Disallow: /private/
+
+User-agent: DuckAssistBot
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /
+
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /static/
+Disallow: /404
+Disallow: /500
+Disallow: /*.json$
+Disallow: /admin/
+Disallow: /private/
+
+# 其他AI爬虫
+User-agent: ChatGPT-User
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /
+
+User-agent: CCBot
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /
+
+User-agent: Applebot
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /static/
+Disallow: /admin/
+Disallow: /private/
+
+# 允许访问静态资源
+Allow: /assets/css/
+Allow: /assets/js/
+Allow: /assets/images/
+
+# 爬虫延迟设置
+Crawl-delay: 1

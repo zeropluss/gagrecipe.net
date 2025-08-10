@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background -->
+  <rect width="200" height="200" fill="#FF6347" rx="20"/>
+  
+  <!-- Burger Bun Top -->
+  <ellipse cx="100" cy="80" rx="60" ry="20" fill="#DEB887"/>
+  <ellipse cx="100" cy="75" rx="60" ry="15" fill="#F5DEB3"/>
+  
+  <!-- Lettuce -->
+  <ellipse cx="100" cy="95" rx="55" ry="8" fill="#32CD32"/>
+  
+  <!-- Tomato -->
+  <ellipse cx="100" cy="105" rx="50" ry="6" fill="#FF6347"/>
+  
+  <!-- Meat Patty -->
+  <ellipse cx="100" cy="115" rx="55" ry="12" fill="#8B4513"/>
+  
+  <!-- Cheese -->
+  <ellipse cx="100" cy="125" rx="50" ry="5" fill="#FFD700"/>
+  
+  <!-- Burger Bun Bottom -->
+  <ellipse cx="100" cy="140" rx="60" ry="15" fill="#DEB887"/>
+  
+  <!-- Text -->
+  <text x="100" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">BURGER</text>
+  <text x="100" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="white">10 min</text>
+</svg>

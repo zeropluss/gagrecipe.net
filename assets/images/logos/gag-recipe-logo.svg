@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="primaryGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#2E8B57;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3CB371;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="secondaryGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </linearGradient>
+    
+    <radialGradient id="iconGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#32CD32;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2E8B57;stop-opacity:1" />
+    </radialGradient>
+    
+    <!-- Drop Shadow Filter -->
+    <filter id="dropShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-color="rgba(46, 139, 87, 0.3)"/>
+    </filter>
+  </defs>
+  
+  <!-- Logo Container Background -->
+  <rect x="0" y="0" width="320" height="80" fill="none"/>
+  
+  <!-- Icon Circle Background -->
+  <circle cx="40" cy="40" r="32" fill="url(#iconGradient)" filter="url(#dropShadow)"/>
+  
+  <!-- Chef Hat Icon -->
+  <g transform="translate(40, 40)">
+    <!-- Hat Base -->
+    <ellipse cx="0" cy="-8" rx="18" ry="8" fill="white" opacity="0.95"/>
+    <!-- Hat Top -->
+    <ellipse cx="0" cy="-18" rx="12" ry="10" fill="white" opacity="0.9"/>
+    <!-- Hat Details -->
+    <ellipse cx="0" cy="-8" rx="15" ry="6" fill="none" stroke="#E8F5E8" stroke-width="1"/>
+  </g>
+  
+  <!-- Cooking Elements -->
+  <g transform="translate(40, 40)">
+    <!-- Steam Lines -->
+    <path d="M -8 -2 Q -6 -8 -8 -14" stroke="white" stroke-width="1.5" fill="none" opacity="0.8"/>
+    <path d="M 0 -2 Q 2 -8 0 -14" stroke="white" stroke-width="1.5" fill="none" opacity="0.8"/>
+    <path d="M 8 -2 Q 10 -8 8 -14" stroke="white" stroke-width="1.5" fill="none" opacity="0.8"/>
+    
+    <!-- Cooking Pot -->
+    <ellipse cx="0" cy="8" rx="12" ry="4" fill="#4A4A4A"/>
+    <rect x="-12" y="4" width="24" height="8" fill="#5A5A5A" rx="2"/>
+    <ellipse cx="0" cy="4" rx="12" ry="4" fill="#6A6A6A"/>
+    
+    <!-- Ingredients -->
+    <!-- Tomato -->
+    <circle cx="-15" cy="12" r="3" fill="#FF6347"/>
+    <path d="M -17 10 Q -15 8 -13 10" fill="#32CD32"/>
+    
+    <!-- Corn -->
+    <ellipse cx="15" cy="10" rx="2" ry="4" fill="#FFD700"/>
+    
+    <!-- Herb Leaf -->
+    <ellipse cx="0" cy="18" rx="3" ry="6" fill="#32CD32" transform="rotate(15)"/>
+  </g>
+  
+  <!-- Main Text -->
+  <text x="90" y="35" font-family="'Segoe UI', 'Arial', sans-serif" font-size="28" font-weight="700" fill="url(#primaryGradient)">GAG</text>
+  <text x="90" y="60" font-family="'Segoe UI', 'Arial', sans-serif" font-size="24" font-weight="500" fill="url(#primaryGradient)">Recipe</text>
+  
+  <!-- Accent Text -->
+  <text x="220" y="30" font-family="'Segoe UI', 'Arial', sans-serif" font-size="12" font-weight="400" fill="#5A6C7D">Grow a Garden</text>
+  <text x="220" y="45" font-family="'Segoe UI', 'Arial', sans-serif" font-size="12" font-weight="400" fill="#5A6C7D">Cooking Guide</text>
+  
+  <!-- Decorative Elements -->
+  <circle cx="200" cy="50" r="2" fill="url(#secondaryGradient)" opacity="0.6"/>
+  <circle cx="210" cy="55" r="1.5" fill="url(#secondaryGradient)" opacity="0.4"/>
+  <circle cx="205" cy="45" r="1" fill="url(#secondaryGradient)" opacity="0.5"/>
+  
+  <!-- Underline Accent -->
+  <rect x="90" y="65" width="120" height="2" fill="url(#secondaryGradient)" rx="1" opacity="0.7"/>
+</svg>

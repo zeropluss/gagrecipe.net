@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background -->
+  <rect width="200" height="200" fill="#4ecdc4" rx="20"/>
+  
+  <!-- Sushi Roll -->
+  <circle cx="100" cy="100" r="50" fill="white"/>
+  <circle cx="100" cy="100" r="45" fill="#FF6347"/>
+  <circle cx="100" cy="100" r="35" fill="#FFD700"/>
+  <circle cx="100" cy="100" r="25" fill="#32CD32"/>
+  <circle cx="100" cy="100" r="15" fill="#FF4500"/>
+  
+  <!-- Nori (Seaweed) -->
+  <circle cx="100" cy="100" r="50" fill="none" stroke="#2F4F2F" stroke-width="3"/>
+  
+  <!-- Chopsticks -->
+  <rect x="140" y="70" width="2" height="60" fill="#8B4513" transform="rotate(15 141 100)"/>
+  <rect x="145" y="70" width="2" height="60" fill="#8B4513" transform="rotate(15 146 100)"/>
+  
+  <!-- Wasabi -->
+  <ellipse cx="160" cy="140" rx="8" ry="6" fill="#32CD32"/>
+  
+  <!-- Text -->
+  <text x="100" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">SUSHI</text>
+  <text x="100" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="white">7 min</text>
+</svg>

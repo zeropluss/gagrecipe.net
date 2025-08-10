@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background -->
+  <rect width="200" height="200" fill="#87CEEB" rx="20"/>
+  
+  <!-- Cone -->
+  <polygon points="100,140 85,160 115,160" fill="#DEB887"/>
+  <path d="M 85 160 L 100 140 L 115 160" stroke="#8B4513" stroke-width="1" fill="none"/>
+  
+  <!-- Ice Cream Scoops -->
+  <!-- Bottom Scoop -->
+  <circle cx="100" cy="120" r="20" fill="#FFB6C1"/>
+  
+  <!-- Middle Scoop -->
+  <circle cx="100" cy="100" r="18" fill="#98FB98"/>
+  
+  <!-- Top Scoop -->
+  <circle cx="100" cy="82" r="16" fill="#F0E68C"/>
+  
+  <!-- Cherry on Top -->
+  <circle cx="100" cy="70" r="4" fill="#FF0000"/>
+  <path d="M 100 66 Q 102 60 105 65" stroke="#32CD32" stroke-width="2" fill="none"/>
+  
+  <!-- Text -->
+  <text x="100" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">ICE CREAM</text>
+  <text x="100" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="white">5 min</text>
+</svg>

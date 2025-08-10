@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAG Recipe Calculator - Grow a Garden Cooking Planner & Ingredient Calculator</title>
+    <meta name="description" content="Plan your GAG recipes with our advanced calculator. Calculate cooking times, ingredient requirements, and optimize your Grow a Garden cooking strategy for maximum rewards.">
+    <meta name="keywords" content="GAG calculator, recipe calculator, Grow a Garden planner, cooking calculator, ingredient calculator, recipe planning, cooking strategy">
+    <link rel="canonical" href="https://gagrecipe.net/calculator/">
+    
+    <!-- Favicon and App Icons -->
+    <link rel="icon" type="image/svg+xml" href="/assets/images/favicons/favicon.svg">
+    <link rel="icon" type="image/svg+xml" sizes="32x32" href="/assets/images/favicons/favicon-32x32.svg">
+    <link rel="icon" type="image/svg+xml" sizes="16x16" href="/assets/images/favicons/favicon-16x16.svg">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/favicons/favicon.svg">
+    <meta name="theme-color" content="#2E8B57">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="GAG Recipe Calculator - Grow a Garden Cooking Planner">
+    <meta property="og:description" content="Plan your GAG recipes with our advanced calculator. Optimize cooking strategy and ingredient planning.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gagrecipe.net/calculator/">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../assets/css/main.css">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EY2S5CRJZ6"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-EY2S5CRJZ6');
+    </script>
+    
+    <!-- Plausible Analytics -->
+    <script defer data-domain="gagrecipe.net" src="https://click.pageview.click/js/script.js"></script>
+    
+    <!-- Structured Data - WebApplication -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "GAG Recipe Calculator",
+        "description": "Advanced calculator for planning Grow a Garden recipes and cooking strategy",
+        "url": "https://gagrecipe.net/calculator/",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Web Browser",
+        "author": {
+            "@type": "Organization",
+            "name": "GAG Recipe"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "GAG Recipe"
+        },
+        "datePublished": "2024-01-15",
+        "dateModified": "2024-01-15"
+    }
+    </script>
+
+    <!-- Structured Data - Breadcrumb -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [{
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://gagrecipe.net/"
+        }, {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Calculator",
+            "item": "https://gagrecipe.net/calculator/"
+        }]
+    }
+    </script>
+
+    <!-- Structured Data - SoftwareApplication -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "GAG Recipe Planning Calculator",
+        "description": "Free online calculator for planning Grow a Garden recipes, ingredients, and cooking strategies",
+        "url": "https://gagrecipe.net/calculator/",
+        "applicationCategory": "UtilityApplication",
+        "operatingSystem": "Any",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "featureList": [
+            "Recipe ingredient calculation",
+            "Cooking time planning",
+            "Ingredient inventory tracking",
+            "Reward estimation"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="/" class="logo">GAG Recipe</a>
+            <ul class="nav-menu">
+                <li><a href="/" class="nav-link">Home</a></li>
+                <li><a href="/recipes/" class="nav-link">Recipes</a></li>
+                <li><a href="/quests/" class="nav-link">Quests</a></li>
+                <li><a href="/calculator/" class="nav-link active">Calculator</a></li>
+            </ul>
+            <button class="mobile-menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>GAG Recipe Calculator & Cooking Planner</h1>
+            <p>Optimize your Grow a Garden cooking strategy with our advanced GAG recipe calculator. Plan ingredient requirements, calculate cooking times, and maximize your rewards with intelligent recipe planning.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Calculator Section -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Recipe Planning Calculator</h2>
+                <p class="section-subtitle">Calculate ingredient requirements and cooking times for your GAG recipe strategy in Grow a Garden.</p>
+            </div>
+            
+            <div class="grid grid-2">
+                <div class="card">
+                    <h3>Recipe Selector</h3>
+                    <div class="filter-group">
+                        <label for="recipe-select">Choose GAG Recipe</label>
+                        <select id="recipe-select" class="filter-select">
+                            <option value="">Select a recipe...</option>
+                            <option value="burger">Burger (10 min)</option>
+                            <option value="pizza">Pizza (7 min)</option>
+                            <option value="sushi">Sushi (7 min)</option>
+                            <option value="cake">Cake (8 min)</option>
+                            <option value="ice-cream">Ice Cream (5 min)</option>
+                            <option value="salad">Salad (5 min)</option>
+                            <option value="hot-dog">Hot Dog (6 min)</option>
+                            <option value="sandwich">Sandwich (6 min)</option>
+                            <option value="pie">Pie (7 min)</option>
+                            <option value="waffle">Waffle (6 min)</option>
+                            <option value="donut">Donut (9 min)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="quantity-input">Number of Recipes</label>
+                        <input type="number" id="quantity-input" class="filter-input" value="1" min="1" max="100">
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="variant-select">Recipe Variant</label>
+                        <select id="variant-select" class="filter-select">
+                            <option value="normal">Normal/Legendary</option>
+                            <option value="mythical">Mythical</option>
+                            <option value="divine">Divine</option>
+                            <option value="prismatic">Prismatic</option>
+                        </select>
+                    </div>
+                    
+                    <button id="calculate-btn" class="filter-button">Calculate Requirements</button>
+                </div>
+
+                <div class="card" id="results-card" style="display: none;">
+                    <h3>Calculation Results</h3>
+                    <div id="recipe-info"></div>
+                    <div id="ingredient-requirements"></div>
+                    <div id="time-calculations"></div>
+                    <div id="reward-estimates"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cooking Planner -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Daily Cooking Planner</h2>
+                <p class="section-subtitle">Plan your daily GAG recipe cooking schedule around Chris P.'s cravings and quest requirements.</p>
+            </div>
+            
+            <div class="grid grid-1">
+                <div class="card">
+                    <h3>Today's Cooking Schedule</h3>
+                    <div class="grid grid-3" style="margin-top: 1.5rem;">
+                        <div class="card">
+                            <h4>🕐 Current Time Slot</h4>
+                            <div style="text-align: center; margin: 1rem 0;">
+                                <div style="font-size: 3rem;">🍕</div>
+                                <h5>Pizza Craving Active</h5>
+                                <p><strong>2x Rewards Until 12:00 PM</strong></p>
+                            </div>
+                            <div class="ingredient-list">
+                                <span class="ingredient-tag">Tomato</span>
+                                <span class="ingredient-tag">Corn</span>
+                                <span class="ingredient-tag">Pepper</span>
+                            </div>
+                            <p style="margin-top: 1rem;">Recommended: Cook 3-5 pizzas now for maximum rewards. 7 minutes per pizza.</p>
+                        </div>
+
+                        <div class="card">
+                            <h4>🕕 Next Time Slot</h4>
+                            <div style="text-align: center; margin: 1rem 0;">
+                                <div style="font-size: 3rem;">🍣</div>
+                                <h5>Sushi Craving Coming</h5>
+                                <p><strong>12:00 PM - 6:00 PM</strong></p>
+                            </div>
+                            <div class="ingredient-list">
+                                <span class="ingredient-tag">4x Bamboo</span>
+                                <span class="ingredient-tag">Corn</span>
+                            </div>
+                            <p style="margin-top: 1rem;">Prepare: Start growing bamboo now. Each sushi takes 7 minutes to cook.</p>
+                        </div>
+
+                        <div class="card">
+                            <h4>🌙 Evening Slot</h4>
+                            <div style="text-align: center; margin: 1rem 0;">
+                                <div style="font-size: 3rem;">🎂</div>
+                                <h5>Cake Craving Tonight</h5>
+                                <p><strong>6:00 PM - 12:00 AM</strong></p>
+                            </div>
+                            <div class="ingredient-list">
+                                <span class="ingredient-tag">2x Kiwi</span>
+                                <span class="ingredient-tag">2x Banana</span>
+                            </div>
+                            <p style="margin-top: 1rem;">Plan Ahead: Harvest kiwi and banana. 8 minutes cooking time per cake.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ingredient Tracker -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Ingredient Inventory Tracker</h2>
+                <p class="section-subtitle">Track your ingredient inventory and plan your garden production for optimal GAG recipe cooking.</p>
+            </div>
+            
+            <div class="grid grid-4">
+                <div class="card">
+                    <h4>🌽 Basic Ingredients</h4>
+                    <div class="ingredient-tracker">
+                        <div class="ingredient-item">
+                            <span>Corn</span>
+                            <input type="number" value="0" min="0" class="ingredient-count">
+                        </div>
+                        <div class="ingredient-item">
+                            <span>Tomato</span>
+                            <input type="number" value="0" min="0" class="ingredient-count">
+                        </div>
+                        <div class="ingredient-item">
+                            <span>Pepper</span>
+                            <input type="number" value="0" min="0" class="ingredient-count">
+                        </div>
+                        <div class="ingredient-item">
+                            <span>Banana</span>
+                            <input type="number" value="0" min="0" class="ingredient-count">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h4>🥝 Fruit Ingredients</h4>
+                    <div class="ingredient-tracker">
+                        <div class="ingredient-item">
+                            <span>Kiwi</span>
+                            <input type="number" value="0" min="0" class="ingredient-count">
+                        </div>
+                        <div class="ingredient-item">
+                            <span>Strawberry</span>
+                            <input type="number" value="0" min="0" class="ingredient-count">
+                        </div>
+                        <div class="ingredient-item">
+                            <span>Blueberry</span>
+                            <input type="number" value="0" min="0" class="ingredient-count">
+                        </div>
+                        <div class="ingredient-item">
+                            <span>Watermelon</span>
+                            <input type="number" value="0" min="0" class="ingredient-count">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h4>🌿 Special Ingredients</h4>
+                    <div class="ingredient-tracker">
+                        <div class="ingredient-item">
+                            <span>Bamboo</span>
+                            <input type="number" value="0" min="0" class="ingredient-count">
+                        </div>
+                        <div class="ingredient-item">
+                            <span>Coconut</span>
+                            <input type="number" value="0" min="0" class="ingredient-count">
+                        </div>
+                        <div class="ingredient-item">
+                            <span>Apple</span>
+                            <input type="number" value="0" min="0" class="ingredient-count">
+                        </div>
+                        <div class="ingredient-item">
+                            <span>Pumpkin</span>
+                            <input type="number" value="0" min="0" class="ingredient-count">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h4>💎 Rare Ingredients</h4>
+                    <div class="ingredient-tracker">
+                        <div class="ingredient-item">
+                            <span>Bone Blossom</span>
+                            <input type="number" value="0" min="0" class="ingredient-count">
+                        </div>
+                        <div class="ingredient-item">
+                            <span>Beanstalk</span>
+                            <input type="number" value="0" min="0" class="ingredient-count">
+                        </div>
+                        <div class="ingredient-item">
+                            <span>Sugar Apple</span>
+                            <input type="number" value="0" min="0" class="ingredient-count">
+                        </div>
+                        <div class="ingredient-item">
+                            <span>Violet Corn</span>
+                            <input type="number" value="0" min="0" class="ingredient-count">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Calculator Features -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Calculator Features</h2>
+                <p class="section-subtitle">Discover all the ways our GAG recipe calculator can optimize your Grow a Garden cooking strategy.</p>
+            </div>
+            
+            <div class="grid grid-3">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-icon">⏱️</div>
+                        <h3 class="card-title">Cooking Time Optimizer</h3>
+                    </div>
+                    <p>Calculate optimal cooking schedules to maximize your time efficiency. Plan multiple GAG recipes around Chris P.'s craving schedule and your available play time in Grow a Garden.</p>
+                    <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                        <li>Multi-recipe time planning</li>
+                        <li>Craving schedule integration</li>
+                        <li>Optimal batch cooking suggestions</li>
+                        <li>AFK cooking time management</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-icon">🌱</div>
+                        <h3 class="card-title">Ingredient Requirement Calculator</h3>
+                    </div>
+                    <p>Calculate exact ingredient requirements for your cooking goals. Plan your garden production cycles to ensure you always have the right crops ready for your favorite GAG recipes.</p>
+                    <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                        <li>Bulk recipe ingredient calculation</li>
+                        <li>Garden planning recommendations</li>
+                        <li>Rare ingredient tracking</li>
+                        <li>Production cycle optimization</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-icon">💰</div>
+                        <h3 class="card-title">Reward Value Calculator</h3>
+                    </div>
+                    <p>Estimate potential rewards from different GAG recipe strategies. Compare the value of different cooking approaches to maximize your rewards per time invested in Grow a Garden.</p>
+                    <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                        <li>Reward value estimation</li>
+                        <li>Strategy comparison tools</li>
+                        <li>ROI calculation for rare ingredients</li>
+                        <li>Optimal recipe selection</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pro Tips -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Calculator Pro Tips</h2>
+                <p class="section-subtitle">Master these advanced strategies to get the most out of your GAG recipe planning and cooking optimization.</p>
+            </div>
+            
+            <div class="grid grid-2">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-icon">📊</div>
+                        <h3 class="card-title">Plan for Peak Efficiency</h3>
+                    </div>
+                    <p>Use the calculator to identify the most efficient GAG recipe combinations for your goals. Consider cooking time, ingredient availability, and reward potential when planning your Grow a Garden cooking sessions.</p>
+                    <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                        <li>Balance quick and long recipes</li>
+                        <li>Optimize ingredient usage</li>
+                        <li>Plan around craving schedules</li>
+                        <li>Maximize reward potential</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-icon">🎯</div>
+                        <h3 class="card-title">Focus on High-Value Recipes</h3>
+                    </div>
+                    <p>Use calculations to identify which GAG recipes provide the best return on investment. Prismatic recipes often require rare ingredients but provide exceptional rewards in Grow a Garden.</p>
+                    <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                        <li>Calculate ingredient cost vs. reward</li>
+                        <li>Identify optimal prismatic recipes</li>
+                        <li>Plan rare ingredient usage</li>
+                        <li>Maximize special event rewards</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>GAG Recipe Calculator</h3>
+                <p>Optimize your Grow a Garden cooking strategy with our advanced calculator tools. Plan ingredients, calculate cooking times, and maximize your GAG recipe rewards with intelligent planning.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Calculator Tools</h3>
+                <ul class="footer-links">
+                    <li><a href="#recipe-calculator">Recipe Calculator</a></li>
+                    <li><a href="#cooking-planner">Cooking Planner</a></li>
+                    <li><a href="#ingredient-tracker">Ingredient Tracker</a></li>
+                    <li><a href="#reward-calculator">Reward Calculator</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Planning Resources</h3>
+                <ul class="footer-links">
+                    <li><a href="/recipes/">Recipe Database</a></li>
+                    <li><a href="/quests/">Quest Planning</a></li>
+                    <li><a href="/ingredients/">Ingredient Guide</a></li>
+                    <li><a href="/rewards/">Reward Guide</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Optimization Tips</h3>
+                <ul class="footer-links">
+                    <li><a href="/tips/cooking-efficiency/">Cooking Efficiency</a></li>
+                    <li><a href="/tips/ingredient-planning/">Ingredient Planning</a></li>
+                    <li><a href="/tips/reward-optimization/">Reward Optimization</a></li>
+                    <li><a href="/tips/time-management/">Time Management</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 GAG Recipe. Advanced calculator for Grow a Garden cooking optimization and strategy planning.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../assets/js/main.js"></script>
+    <script>
+        // Calculator functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const calculateBtn = document.getElementById('calculate-btn');
+            const recipeSelect = document.getElementById('recipe-select');
+            const quantityInput = document.getElementById('quantity-input');
+            const variantSelect = document.getElementById('variant-select');
+            const resultsCard = document.getElementById('results-card');
+
+            // Recipe data
+            const recipes = {
+                'burger': {
+                    name: 'Burger',
+                    time: 10,
+                    ingredients: {
+                        normal: ['Pepper', 'Corn', 'Tomato'],
+                        mythical: ['Pepper', 'Corn', 'Tomato', 'Bone Blossom', 'Beanstalk'],
+                        divine: ['3x Bone Blossom', 'Corn', 'Tomato'],
+                        prismatic: ['Violet Corn', 'Tomato', '3x Bone Blossom']
+                    }
+                },
+                'pizza': {
+                    name: 'Pizza',
+                    time: 7,
+                    ingredients: {
+                        normal: ['Tomato', 'Corn', 'Pepper'],
+                        mythical: ['Tomato', 'Corn', 'Pepper', '2x Sugar Apple'],
+                        divine: ['Sugar Apple', 'Bone Blossom', 'Corn'],
+                        prismatic: ['Beanstalk', 'Banana', '3x Bone Blossom']
+                    }
+                },
+                'ice-cream': {
+                    name: 'Ice Cream',
+                    time: 5,
+                    ingredients: {
+                        normal: ['Corn', 'Sweet Fruit'],
+                        mythical: ['Banana', 'Sugar Apple'],
+                        divine: ['3x Sugar Apple', 'Corn'],
+                        prismatic: ['Sugarglaze', 'Sugar Apple', '3x Bone Blossom']
+                    }
+                }
+            };
+
+            calculateBtn.addEventListener('click', function() {
+                const selectedRecipe = recipeSelect.value;
+                const quantity = parseInt(quantityInput.value);
+                const variant = variantSelect.value;
+
+                if (!selectedRecipe) {
+                    alert('Please select a recipe first!');
+                    return;
+                }
+
+                const recipe = recipes[selectedRecipe];
+                if (!recipe) {
+                    alert('Recipe data not found!');
+                    return;
+                }
+
+                // Calculate results
+                const totalTime = recipe.time * quantity;
+                const ingredients = recipe.ingredients[variant] || recipe.ingredients.normal;
+
+                // Display results
+                resultsCard.style.display = 'block';
+                
+                document.getElementById('recipe-info').innerHTML = `
+                    <h4>${recipe.name} (${variant})</h4>
+                    <p>Quantity: ${quantity} recipes</p>
+                `;
+
+                document.getElementById('ingredient-requirements').innerHTML = `
+                    <h5>Required Ingredients:</h5>
+                    <div class="ingredient-list">
+                        ${ingredients.map(ing => `<span class="ingredient-tag">${ing}</span>`).join('')}
+                    </div>
+                    <p style="margin-top: 0.5rem;"><em>Multiply by ${quantity} for total requirements</em></p>
+                `;
+
+                document.getElementById('time-calculations').innerHTML = `
+                    <h5>Time Requirements:</h5>
+                    <p>Per recipe: ${recipe.time} minutes</p>
+                    <p>Total cooking time: ${totalTime} minutes (${Math.floor(totalTime/60)}h ${totalTime%60}m)</p>
+                `;
+
+                document.getElementById('reward-estimates').innerHTML = `
+                    <h5>Estimated Rewards:</h5>
+                    <p>Rarity level: ${variant.charAt(0).toUpperCase() + variant.slice(1)}</p>
+                    <p>Reward multiplier: ${variant === 'prismatic' ? '4x' : variant === 'divine' ? '3x' : variant === 'mythical' ? '2x' : '1x'}</p>
+                `;
+            });
+        });
+    </script>
+    
+    <style>
+        .ingredient-tracker {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+        
+        .ingredient-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem;
+            background: var(--bg-color);
+            border-radius: 8px;
+        }
+        
+        .ingredient-count {
+            width: 60px;
+            padding: 0.25rem;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            text-align: center;
+        }
+    </style>
+</body>
+</html>

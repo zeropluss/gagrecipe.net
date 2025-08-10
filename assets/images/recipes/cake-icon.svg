@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background -->
+  <rect width="200" height="200" fill="#FFB6C1" rx="20"/>
+  
+  <!-- Cake Base -->
+  <ellipse cx="100" cy="140" rx="50" ry="15" fill="#8B4513"/>
+  <rect x="50" y="125" width="100" height="30" fill="#DEB887"/>
+  <ellipse cx="100" cy="125" rx="50" ry="15" fill="#F5DEB3"/>
+  
+  <!-- Cake Middle Layer -->
+  <ellipse cx="100" cy="110" rx="45" ry="12" fill="#8B4513"/>
+  <rect x="55" y="98" width="90" height="24" fill="#FFB6C1"/>
+  <ellipse cx="100" cy="98" rx="45" ry="12" fill="#FFC0CB"/>
+  
+  <!-- Cake Top Layer -->
+  <ellipse cx="100" cy="85" rx="40" ry="10" fill="#8B4513"/>
+  <rect x="60" y="75" width="80" height="20" fill="#FF69B4"/>
+  <ellipse cx="100" cy="75" rx="40" ry="10" fill="#FF1493"/>
+  
+  <!-- Candles -->
+  <rect x="85" y="65" width="3" height="15" fill="#FFD700"/>
+  <rect x="95" y="60" width="3" height="20" fill="#FFD700"/>
+  <rect x="105" y="65" width="3" height="15" fill="#FFD700"/>
+  
+  <!-- Flames -->
+  <ellipse cx="86.5" cy="62" rx="2" ry="4" fill="#FF4500"/>
+  <ellipse cx="96.5" cy="57" rx="2" ry="4" fill="#FF4500"/>
+  <ellipse cx="106.5" cy="62" rx="2" ry="4" fill="#FF4500"/>
+  
+  <!-- Decorative Dots -->
+  <circle cx="80" cy="90" r="3" fill="#FFD700"/>
+  <circle cx="120" cy="85" r="3" fill="#FFD700"/>
+  <circle cx="75" cy="115" r="3" fill="#FF1493"/>
+  <circle cx="125" cy="110" r="3" fill="#FF1493"/>
+  
+  <!-- Text -->
+  <text x="100" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">CAKE</text>
+  <text x="100" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="white">8 min</text>
+</svg>

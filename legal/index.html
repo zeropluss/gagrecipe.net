@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>法律条款 - GAG Recipe</title>
+    <meta name="description" content="GAG Recipe网站的法律条款、隐私政策、服务条款和免责声明。了解我们的政策和使用条件。">
+    <meta name="keywords" content="GAG Recipe法律条款, 隐私政策, 服务条款, 免责声明, 用户协议">
+    <meta name="author" content="GAG Recipe">
+    <link rel="canonical" href="https://gagrecipe.net/legal/">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="法律条款 - GAG Recipe">
+    <meta property="og:description" content="查看GAG Recipe网站的完整法律条款、隐私政策和使用条件。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gagrecipe.net/legal/">
+    <meta property="og:image" content="https://gagrecipe.net/assets/images/og/og-main.svg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/assets/images/favicons/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../assets/css/main.css">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EY2S5CRJZ6"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-EY2S5CRJZ6');
+    </script>
+    
+    <!-- Plausible Analytics -->
+    <script defer data-domain="gagrecipe.net" src="https://click.pageview.click/js/script.js"></script>
+    
+    <!-- Legal Page Specific Styles -->
+    <style>
+        .legal-nav {
+            background: var(--bg-accent);
+            padding: var(--space-lg) 0;
+            border-bottom: 1px solid var(--border-light);
+            margin-bottom: var(--space-2xl);
+        }
+        
+        .legal-nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--space-xl);
+        }
+        
+        .legal-nav-list {
+            display: flex;
+            gap: var(--space-lg);
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            flex-wrap: wrap;
+        }
+        
+        .legal-nav-link {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            padding: var(--space-sm) var(--space-lg);
+            border-radius: var(--radius-medium);
+            transition: all 0.2s ease;
+            border: 2px solid transparent;
+        }
+        
+        .legal-nav-link:hover,
+        .legal-nav-link.active {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+            transform: translateY(-1px);
+        }
+        
+        .legal-overview {
+            background: linear-gradient(135deg, var(--bg-accent) 0%, var(--bg-secondary) 100%);
+            border-radius: var(--radius-xl);
+            padding: var(--space-3xl);
+            margin-bottom: var(--space-3xl);
+            text-align: center;
+            border: 1px solid var(--border-light);
+        }
+        
+        .legal-overview h1 {
+            color: var(--primary-color);
+            font-size: var(--font-4xl);
+            margin-bottom: var(--space-lg);
+        }
+        
+        .legal-overview p {
+            font-size: var(--font-lg);
+            color: var(--text-secondary);
+            max-width: 800px;
+            margin: 0 auto var(--space-xl);
+        }
+        
+        .legal-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: var(--space-xl);
+            margin-bottom: var(--space-3xl);
+        }
+        
+        .legal-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-large);
+            padding: var(--space-2xl);
+            box-shadow: var(--shadow-light);
+            border: 1px solid var(--border-light);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .legal-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .legal-card:hover::before {
+            opacity: 1;
+        }
+        
+        .legal-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .legal-card-icon {
+            font-size: var(--font-3xl);
+            margin-bottom: var(--space-lg);
+            display: block;
+        }
+        
+        .legal-card h2 {
+            color: var(--text-primary);
+            font-size: var(--font-2xl);
+            margin-bottom: var(--space-lg);
+        }
+        
+        .legal-card p {
+            color: var(--text-secondary);
+            margin-bottom: var(--space-lg);
+            line-height: 1.7;
+        }
+        
+        .legal-card-link {
+            display: inline-flex;
+            align-items: center;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            padding: var(--space-sm) var(--space-lg);
+            border: 2px solid var(--primary-color);
+            border-radius: var(--radius-medium);
+            transition: all 0.2s ease;
+        }
+        
+        .legal-card-link:hover {
+            background: var(--primary-color);
+            color: white;
+            transform: translateY(-1px);
+        }
+        
+        .legal-card-link::after {
+            content: "→";
+            margin-left: var(--space-sm);
+            transition: transform 0.2s ease;
+        }
+        
+        .legal-card-link:hover::after {
+            transform: translateX(2px);
+        }
+        
+        .contact-section {
+            background: var(--bg-accent);
+            border-radius: var(--radius-xl);
+            padding: var(--space-3xl);
+            text-align: center;
+            border: 1px solid var(--border-light);
+        }
+        
+        .contact-section h2 {
+            color: var(--primary-color);
+            font-size: var(--font-3xl);
+            margin-bottom: var(--space-lg);
+        }
+        
+        .contact-section p {
+            font-size: var(--font-lg);
+            color: var(--text-secondary);
+            margin-bottom: var(--space-xl);
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-2xl);
+            flex-wrap: wrap;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+        
+        .contact-item::before {
+            font-size: var(--font-xl);
+        }
+        
+        .contact-item.email::before {
+            content: "📧";
+        }
+        
+        .contact-item.location::before {
+            content: "📍";
+        }
+        
+        @media (max-width: 768px) {
+            .legal-nav-list {
+                flex-direction: column;
+                gap: var(--space-sm);
+            }
+            
+            .legal-nav-link {
+                text-align: center;
+            }
+            
+            .legal-overview {
+                padding: var(--space-2xl);
+            }
+            
+            .legal-overview h1 {
+                font-size: var(--font-3xl);
+            }
+            
+            .legal-cards {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: var(--space-lg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="/" class="logo">GAG Recipe</a>
+            <ul class="nav-menu">
+                <li><a href="/" class="nav-link">Home</a></li>
+                <li><a href="/recipes/" class="nav-link">Recipes</a></li>
+                <li><a href="/quests/" class="nav-link">Quests</a></li>
+                <li><a href="/calculator/" class="nav-link">Calculator</a></li>
+            </ul>
+            <button class="mobile-menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb Navigation -->
+    <nav class="breadcrumb">
+        <div class="breadcrumb-container">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="/" class="breadcrumb-link">首页</a></li>
+                <li class="breadcrumb-item"><span class="breadcrumb-current">法律条款</span></li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- Legal Navigation -->
+    <nav class="legal-nav">
+        <div class="legal-nav-container">
+            <ul class="legal-nav-list">
+                <li><a href="/legal/" class="legal-nav-link active">概览</a></li>
+                <li><a href="/legal/privacy-policy.html" class="legal-nav-link">隐私政策</a></li>
+                <li><a href="/legal/terms-of-service.html" class="legal-nav-link">服务条款</a></li>
+                <li><a href="/legal/disclaimer.html" class="legal-nav-link">免责声明</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Legal Overview -->
+        <section class="legal-overview">
+            <h1>法律条款与政策</h1>
+            <p>欢迎访问GAG Recipe！我们致力于为用户提供透明、安全的服务体验。请仔细阅读以下法律条款和政策，以了解您在使用我们网站时的权利和义务。我们的政策旨在保护您的隐私权益，确保服务的合法合规运营。</p>
+        </section>
+
+        <!-- Legal Cards -->
+        <section class="legal-cards">
+            <article class="legal-card">
+                <span class="legal-card-icon">🔒</span>
+                <h2>隐私政策</h2>
+                <p>了解我们如何收集、使用、存储和保护您的个人信息。我们承诺保护您的隐私权，严格按照相关法律法规处理您的数据，确保信息安全。</p>
+                <a href="/legal/privacy-policy.html" class="legal-card-link">查看隐私政策</a>
+            </article>
+
+            <article class="legal-card">
+                <span class="legal-card-icon">📋</span>
+                <h2>服务条款</h2>
+                <p>详细说明使用GAG Recipe网站的条件和规则。包括用户行为规范、服务范围、知识产权保护等重要条款，请务必仔细阅读。</p>
+                <a href="/legal/terms-of-service.html" class="legal-card-link">查看服务条款</a>
+            </article>
+
+            <article class="legal-card">
+                <span class="legal-card-icon">⚖️</span>
+                <h2>免责声明</h2>
+                <p>说明我们的服务范围和责任限制。明确网站内容的性质、使用风险以及相关免责条款，帮助您更好地理解服务边界。</p>
+                <a href="/legal/disclaimer.html" class="legal-card-link">查看免责声明</a>
+            </article>
+
+            <article class="legal-card">
+                <span class="legal-card-icon">🍪</span>
+                <h2>Cookie政策</h2>
+                <p>了解我们如何使用Cookie和类似技术来改善您的浏览体验。包括Cookie类型、用途以及您的选择权利等详细信息。</p>
+                <a href="/legal/cookie-policy.html" class="legal-card-link">查看Cookie政策</a>
+            </article>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section">
+            <h2>联系我们</h2>
+            <p>如果您对我们的法律条款有任何疑问或需要更多信息，请随时联系我们。我们将在收到您的询问后尽快回复。</p>
+            <div class="contact-info">
+                <div class="contact-item email">legal@gagrecipe.net</div>
+                <div class="contact-item location">中国大陆</div>
+            </div>
+        </section>
+
+        <!-- Last Updated -->
+        <section class="section">
+            <div class="card">
+                <h3>最后更新</h3>
+                <p>本页面最后更新时间：2024年1月15日</p>
+                <p>我们可能会定期更新我们的法律条款和政策。任何重大变更都会在网站上发布通知，并通过适当的方式通知用户。建议您定期查看本页面以了解最新信息。</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>GAG Recipe</h3>
+                <p>Your ultimate guide to mastering every recipe in Grow a Garden. From simple salads to legendary burgers, we help you unlock every cooking secret in this popular Roblox game.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="/recipes/">All Recipes</a></li>
+                    <li><a href="/quests/">Cooking Quests</a></li>
+                    <li><a href="/calculator/">Recipe Calculator</a></li>
+                    <li><a href="/guides/">Cooking Guides</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul class="footer-links">
+                    <li><a href="/legal/">法律条款</a></li>
+                    <li><a href="/legal/privacy-policy.html">隐私政策</a></li>
+                    <li><a href="/legal/terms-of-service.html">服务条款</a></li>
+                    <li><a href="/legal/disclaimer.html">免责声明</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Game Resources</h3>
+                <ul class="footer-links">
+                    <li><a href="/ingredients/">Ingredient Guide</a></li>
+                    <li><a href="/rewards/">Cooking Rewards</a></li>
+                    <li><a href="/pets/">Pet Feeding Guide</a></li>
+                    <li><a href="/tips/">Pro Tips</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 GAG Recipe. All rights reserved. Not affiliated with Roblox Corporation.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

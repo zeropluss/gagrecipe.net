@@ -1,0 +1,24 @@
+# GAG Recipe
+
+> GAG Recipe是专门为Grow a Garden游戏玩家提供的完整烹饪指南网站。我们提供详细的食谱信息、烹饪技巧、任务攻略和游戏工具，帮助玩家掌握游戏中的所有11种食谱。
+
+GAG Recipe是一个非官方的Grow a Garden游戏指南网站，专注于提供准确、详细的烹饪相关信息。我们涵盖了从简单的沙拉到传奇汉堡的所有食谱，包括食材获取、烹饪时间、奖励系统和优化策略。网站还提供Chris P.的渴望系统指南、每日任务攻略和专业技巧分享。
+
+## 核心内容
+- [食谱大全](https://gagrecipe.net/recipes/)：完整的11种GAG食谱详细指南，包括汉堡、披萨、寿司、冰淇淋、蛋糕等
+- [烹饪任务](https://gagrecipe.net/quests/)：Chris P.的渴望系统、每日挑战和特殊活动攻略
+- [食材指南](https://gagrecipe.net/ingredients/)：所有烹饪材料的获取方法和用途说明
+- [奖励系统](https://gagrecipe.net/rewards/)：详细的奖励机制和稀有度等级说明
+
+## 实用工具
+- [食谱计算器](https://gagrecipe.net/calculator/)：烹饪策略规划和食材效率优化工具
+- [专业技巧](https://gagrecipe.net/tips/)：高级烹饪策略和优化方法
+
+## 法律信息
+- [隐私政策](https://gagrecipe.net/legal/privacy-policy.html)：详细的用户隐私保护政策
+- [服务条款](https://gagrecipe.net/legal/terms-of-service.html)：网站使用条款和用户协议
+- [免责声明](https://gagrecipe.net/legal/disclaimer.html)：服务范围和责任限制说明
+
+## 可选
+- [Cookie政策](https://gagrecipe.net/legal/cookie-policy.html)：Cookie使用说明和管理选项
+- [关于我们](https://gagrecipe.net/legal/)：网站简介和联系方式

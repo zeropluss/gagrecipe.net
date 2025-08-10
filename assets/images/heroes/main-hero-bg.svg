@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Background Gradient -->
+  <defs>
+    <linearGradient id="heroGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2E8B57;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#228B22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#32CD32;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Pattern for texture -->
+    <pattern id="texture" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse">
+      <circle cx="20" cy="20" r="15" fill="#32CD32" opacity="0.1"/>
+      <circle cx="80" cy="40" r="12" fill="#FFD700" opacity="0.1"/>
+      <circle cx="50" cy="80" r="18" fill="#FF6347" opacity="0.1"/>
+    </pattern>
+  </defs>
+  
+  <!-- Main Background -->
+  <rect width="1920" height="1080" fill="url(#heroGradient)"/>
+  
+  <!-- Texture Overlay -->
+  <rect width="1920" height="1080" fill="url(#texture)"/>
+  
+  <!-- Floating Ingredients -->
+  <!-- Tomatoes -->
+  <circle cx="200" cy="200" r="30" fill="#FF6347" opacity="0.3"/>
+  <circle cx="1700" cy="300" r="25" fill="#FF6347" opacity="0.2"/>
+  <circle cx="300" cy="800" r="35" fill="#FF6347" opacity="0.25"/>
+  
+  <!-- Corn -->
+  <ellipse cx="800" cy="150" rx="20" ry="40" fill="#FFD700" opacity="0.3"/>
+  <ellipse cx="1200" cy="700" rx="18" ry="35" fill="#FFD700" opacity="0.2"/>
+  <ellipse cx="1600" cy="800" rx="22" ry="42" fill="#FFD700" opacity="0.25"/>
+  
+  <!-- Peppers -->
+  <ellipse cx="400" cy="400" rx="15" ry="30" fill="#FF4500" opacity="0.3"/>
+  <ellipse cx="1400" cy="200" rx="12" ry="25" fill="#FF4500" opacity="0.2"/>
+  <ellipse cx="600" cy="900" rx="18" ry="35" fill="#FF4500" opacity="0.25"/>
+  
+  <!-- Cooking Elements -->
+  <!-- Steam clouds -->
+  <ellipse cx="1000" cy="300" rx="80" ry="40" fill="white" opacity="0.1"/>
+  <ellipse cx="1100" cy="280" rx="60" ry="30" fill="white" opacity="0.08"/>
+  <ellipse cx="1050" cy="250" rx="70" ry="35" fill="white" opacity="0.06"/>
+  
+  <!-- More steam -->
+  <ellipse cx="500" cy="600" rx="70" ry="35" fill="white" opacity="0.1"/>
+  <ellipse cx="1500" cy="500" rx="85" ry="42" fill="white" opacity="0.08"/>
+  
+  <!-- Sparkles/Stars -->
+  <polygon points="150,100 155,110 165,110 157,118 160,128 150,122 140,128 143,118 135,110 145,110" fill="#FFD700" opacity="0.4"/>
+  <polygon points="1800,150 1805,160 1815,160 1807,168 1810,178 1800,172 1790,178 1793,168 1785,160 1795,160" fill="#FFD700" opacity="0.3"/>
+  <polygon points="100,700 105,710 115,710 107,718 110,728 100,722 90,728 93,718 85,710 95,710" fill="#FFD700" opacity="0.35"/>
+  <polygon points="1750,600 1755,610 1765,610 1757,618 1760,628 1750,622 1740,628 1743,618 1735,610 1745,610" fill="#FFD700" opacity="0.25"/>
+  
+  <!-- Kitchen utensils silhouettes -->
+  <!-- Spatula -->
+  <rect x="1300" y="400" width="8" height="80" fill="white" opacity="0.1"/>
+  <ellipse cx="1304" cy="390" rx="12" ry="8" fill="white" opacity="0.1"/>
+  
+  <!-- Spoon -->
+  <rect x="700" y="200" width="6" height="60" fill="white" opacity="0.1"/>
+  <circle cx="703" cy="195" r="8" fill="white" opacity="0.1"/>
+</svg>

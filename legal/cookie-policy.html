@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie政策 - GAG Recipe</title>
+    <meta name="description" content="GAG Recipe Cookie政策 - 了解我们如何使用Cookie和类似技术来改善您的浏览体验，包括Cookie类型、用途以及您的选择权利。">
+    <meta name="keywords" content="GAG Recipe Cookie政策, Cookie使用, 浏览器Cookie, 隐私设置, 跟踪技术">
+    <meta name="author" content="GAG Recipe">
+    <link rel="canonical" href="https://gagrecipe.net/legal/cookie-policy.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Cookie政策 - GAG Recipe">
+    <meta property="og:description" content="查看GAG Recipe网站的Cookie政策，了解我们如何使用Cookie技术。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gagrecipe.net/legal/cookie-policy.html">
+    <meta property="og:image" content="https://gagrecipe.net/assets/images/og/og-main.svg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/assets/images/favicons/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../assets/css/main.css">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EY2S5CRJZ6"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-EY2S5CRJZ6');
+    </script>
+    
+    <!-- Plausible Analytics -->
+    <script defer data-domain="gagrecipe.net" src="https://click.pageview.click/js/script.js"></script>
+    
+    <!-- Legal Page Specific Styles -->
+    <style>
+        .legal-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 var(--space-xl);
+        }
+        
+        .legal-header {
+            text-align: center;
+            background: linear-gradient(135deg, var(--bg-accent) 0%, var(--bg-secondary) 100%);
+            border-radius: var(--radius-xl);
+            padding: var(--space-3xl);
+            margin-bottom: var(--space-3xl);
+            border: 1px solid var(--border-light);
+        }
+        
+        .legal-header h1 {
+            color: var(--primary-color);
+            font-size: var(--font-4xl);
+            margin-bottom: var(--space-lg);
+        }
+        
+        .legal-header .last-updated {
+            color: var(--text-secondary);
+            font-size: var(--font-lg);
+            font-weight: 600;
+            background: var(--card-bg);
+            padding: var(--space-sm) var(--space-lg);
+            border-radius: var(--radius-medium);
+            display: inline-block;
+            border: 1px solid var(--border-light);
+        }
+        
+        .legal-nav {
+            background: var(--bg-accent);
+            padding: var(--space-lg) 0;
+            border-bottom: 1px solid var(--border-light);
+            margin-bottom: var(--space-2xl);
+        }
+        
+        .legal-nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--space-xl);
+        }
+        
+        .legal-nav-list {
+            display: flex;
+            gap: var(--space-lg);
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            flex-wrap: wrap;
+        }
+        
+        .legal-nav-link {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            padding: var(--space-sm) var(--space-lg);
+            border-radius: var(--radius-medium);
+            transition: all 0.2s ease;
+            border: 2px solid transparent;
+        }
+        
+        .legal-nav-link:hover,
+        .legal-nav-link.active {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+            transform: translateY(-1px);
+        }
+        
+        .legal-section {
+            background: var(--card-bg);
+            border-radius: var(--radius-large);
+            padding: var(--space-2xl);
+            margin-bottom: var(--space-2xl);
+            box-shadow: var(--shadow-light);
+            border: 1px solid var(--border-light);
+        }
+        
+        .legal-section h2 {
+            color: var(--primary-color);
+            font-size: var(--font-2xl);
+            margin-bottom: var(--space-lg);
+            padding-bottom: var(--space-sm);
+            border-bottom: 2px solid var(--border-medium);
+        }
+        
+        .legal-section h3 {
+            color: var(--text-primary);
+            font-size: var(--font-xl);
+            margin-bottom: var(--space-md);
+            margin-top: var(--space-lg);
+        }
+        
+        .legal-section p {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: var(--space-lg);
+        }
+        
+        .legal-section ul, .legal-section ol {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: var(--space-lg);
+            padding-left: var(--space-xl);
+        }
+        
+        .legal-section li {
+            margin-bottom: var(--space-sm);
+        }
+        
+        .cookie-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: var(--space-lg) 0;
+            background: var(--card-bg);
+            border-radius: var(--radius-medium);
+            overflow: hidden;
+            box-shadow: var(--shadow-light);
+        }
+        
+        .cookie-table th,
+        .cookie-table td {
+            padding: var(--space-md);
+            text-align: left;
+            border-bottom: 1px solid var(--border-light);
+        }
+        
+        .cookie-table th {
+            background: var(--bg-accent);
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+        
+        .cookie-table td {
+            color: var(--text-secondary);
+        }
+        
+        .cookie-table tr:last-child td {
+            border-bottom: none;
+        }
+        
+        .highlight-box {
+            background: var(--bg-accent);
+            border-left: 4px solid var(--primary-color);
+            padding: var(--space-lg);
+            margin: var(--space-lg) 0;
+            border-radius: 0 var(--radius-medium) var(--radius-medium) 0;
+        }
+        
+        .highlight-box p {
+            margin-bottom: 0;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+        
+        .info-box {
+            background: linear-gradient(135deg, #D1ECF1 0%, #BEE5EB 100%);
+            border-left: 4px solid #0C5460;
+            padding: var(--space-lg);
+            margin: var(--space-lg) 0;
+            border-radius: 0 var(--radius-medium) var(--radius-medium) 0;
+        }
+        
+        .info-box p {
+            margin-bottom: 0;
+            font-weight: 600;
+            color: #0C5460;
+        }
+        
+        .settings-box {
+            background: linear-gradient(135deg, var(--secondary-color) 0%, #FFA500 100%);
+            color: var(--text-primary);
+            padding: var(--space-2xl);
+            border-radius: var(--radius-large);
+            text-align: center;
+            margin: var(--space-2xl) 0;
+        }
+        
+        .settings-box h3 {
+            color: var(--text-primary);
+            margin-bottom: var(--space-lg);
+        }
+        
+        .settings-box p {
+            color: var(--text-primary);
+            margin-bottom: var(--space-lg);
+        }
+        
+        .cookie-controls {
+            display: flex;
+            gap: var(--space-md);
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .cookie-btn {
+            background: var(--primary-color);
+            color: white;
+            padding: var(--space-sm) var(--space-lg);
+            border: none;
+            border-radius: var(--radius-medium);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .cookie-btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-1px);
+        }
+        
+        .cookie-btn.secondary {
+            background: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+        
+        .cookie-btn.secondary:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+        
+        .contact-box {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 100%);
+            color: white;
+            padding: var(--space-2xl);
+            border-radius: var(--radius-large);
+            text-align: center;
+            margin-top: var(--space-3xl);
+        }
+        
+        .contact-box h3 {
+            color: white;
+            margin-bottom: var(--space-lg);
+        }
+        
+        .contact-box p {
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: var(--space-lg);
+        }
+        
+        .contact-email {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            padding: var(--space-sm) var(--space-lg);
+            border-radius: var(--radius-medium);
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            transition: all 0.2s ease;
+        }
+        
+        .contact-email:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-1px);
+        }
+        
+        @media (max-width: 768px) {
+            .legal-content {
+                padding: 0 var(--space-lg);
+            }
+            
+            .legal-header {
+                padding: var(--space-2xl);
+            }
+            
+            .legal-header h1 {
+                font-size: var(--font-3xl);
+            }
+            
+            .legal-section {
+                padding: var(--space-lg);
+            }
+            
+            .legal-nav-list {
+                flex-direction: column;
+                gap: var(--space-sm);
+            }
+            
+            .legal-nav-link {
+                text-align: center;
+            }
+            
+            .cookie-table {
+                font-size: var(--font-sm);
+            }
+            
+            .cookie-table th,
+            .cookie-table td {
+                padding: var(--space-sm);
+            }
+            
+            .cookie-controls {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="/" class="logo">GAG Recipe</a>
+            <ul class="nav-menu">
+                <li><a href="/" class="nav-link">Home</a></li>
+                <li><a href="/recipes/" class="nav-link">Recipes</a></li>
+                <li><a href="/quests/" class="nav-link">Quests</a></li>
+                <li><a href="/calculator/" class="nav-link">Calculator</a></li>
+            </ul>
+            <button class="mobile-menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb Navigation -->
+    <nav class="breadcrumb">
+        <div class="breadcrumb-container">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="/" class="breadcrumb-link">首页</a></li>
+                <li class="breadcrumb-item"><a href="/legal/" class="breadcrumb-link">法律条款</a></li>
+                <li class="breadcrumb-item"><span class="breadcrumb-current">Cookie政策</span></li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- Legal Navigation -->
+    <nav class="legal-nav">
+        <div class="legal-nav-container">
+            <ul class="legal-nav-list">
+                <li><a href="/legal/" class="legal-nav-link">概览</a></li>
+                <li><a href="/legal/privacy-policy.html" class="legal-nav-link">隐私政策</a></li>
+                <li><a href="/legal/terms-of-service.html" class="legal-nav-link">服务条款</a></li>
+                <li><a href="/legal/disclaimer.html" class="legal-nav-link">免责声明</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="legal-content">
+            <!-- Header -->
+            <header class="legal-header">
+                <h1>Cookie政策</h1>
+                <div class="last-updated">最后更新：2024年1月15日</div>
+            </header>
+
+            <!-- Introduction -->
+            <section class="legal-section">
+                <h2>1. 什么是Cookie</h2>
+                <p>Cookie是当您访问网站时存储在您设备上的小型文本文件。它们被广泛用于使网站正常工作，提高效率，并向网站所有者提供信息。</p>
+                
+                <div class="info-box">
+                    <p>Cookie本身不会损害您的设备或文件。它们只是帮助我们为您提供更好的网站体验的工具。</p>
+                </div>
+                
+                <p>GAG Recipe使用Cookie和类似技术来改善您的浏览体验，分析网站使用情况，并提供个性化内容。本政策解释了我们如何使用这些技术以及您的选择权利。</p>
+            </section>
+
+            <!-- Cookie Types -->
+            <section class="legal-section">
+                <h2>2. Cookie类型</h2>
+                
+                <h3>2.1 按功能分类</h3>
+                
+                <h4>必要Cookie</h4>
+                <p>这些Cookie对于网站的基本功能是必需的，无法禁用：</p>
+                <ul>
+                    <li>会话管理Cookie</li>
+                    <li>安全Cookie</li>
+                    <li>负载平衡Cookie</li>
+                    <li>用户界面自定义Cookie</li>
+                </ul>
+                
+                <h4>功能Cookie</h4>
+                <p>这些Cookie使网站能够记住您的选择并提供增强功能：</p>
+                <ul>
+                    <li>语言偏好设置</li>
+                    <li>主题选择</li>
+                    <li>表单数据记忆</li>
+                    <li>用户界面设置</li>
+                </ul>
+                
+                <h4>分析Cookie</h4>
+                <p>这些Cookie帮助我们了解访问者如何与网站互动：</p>
+                <ul>
+                    <li>页面访问统计</li>
+                    <li>用户行为分析</li>
+                    <li>网站性能监控</li>
+                    <li>错误报告</li>
+                </ul>
+                
+                <h4>营销Cookie</h4>
+                <p>这些Cookie用于跟踪访问者的网站活动，目的是显示相关和吸引人的广告：</p>
+                <ul>
+                    <li>广告个性化</li>
+                    <li>社交媒体集成</li>
+                    <li>跨网站跟踪</li>
+                    <li>重定向广告</li>
+                </ul>
+                
+                <h3>2.2 按持续时间分类</h3>
+                
+                <h4>会话Cookie</h4>
+                <p>这些Cookie在您关闭浏览器时自动删除，用于：</p>
+                <ul>
+                    <li>维护登录状态</li>
+                    <li>购物车内容</li>
+                    <li>表单数据</li>
+                    <li>页面导航</li>
+                </ul>
+                
+                <h4>持久Cookie</h4>
+                <p>这些Cookie在您的设备上保存指定的时间，用于：</p>
+                <ul>
+                    <li>记住登录信息</li>
+                    <li>保存偏好设置</li>
+                    <li>分析长期使用模式</li>
+                    <li>提供个性化体验</li>
+                </ul>
+            </section>
+
+            <!-- Our Cookie Usage -->
+            <section class="legal-section">
+                <h2>3. 我们如何使用Cookie</h2>
+                
+                <p>GAG Recipe使用Cookie来：</p>
+                
+                <ul>
+                    <li><strong>确保网站正常运行：</strong>处理您的请求并提供核心功能</li>
+                    <li><strong>改善用户体验：</strong>记住您的偏好和设置</li>
+                    <li><strong>分析网站使用情况：</strong>了解哪些内容最受欢迎</li>
+                    <li><strong>优化网站性能：</strong>识别和解决技术问题</li>
+                    <li><strong>提供个性化内容：</strong>根据您的兴趣定制内容</li>
+                    <li><strong>安全保护：</strong>检测和防止恶意活动</li>
+                </ul>
+                
+                <div class="highlight-box">
+                    <p>我们不会使用Cookie来收集个人身份信息，除非您明确提供此类信息。</p>
+                </div>
+            </section>
+
+            <!-- Cookie Details -->
+            <section class="legal-section">
+                <h2>4. 具体Cookie详情</h2>
+                
+                <p>以下是我们网站上使用的主要Cookie的详细信息：</p>
+                
+                <table class="cookie-table">
+                    <thead>
+                        <tr>
+                            <th>Cookie名称</th>
+                            <th>类型</th>
+                            <th>用途</th>
+                            <th>持续时间</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>session_id</td>
+                            <td>必要</td>
+                            <td>维护用户会话</td>
+                            <td>会话结束</td>
+                        </tr>
+                        <tr>
+                            <td>user_preferences</td>
+                            <td>功能</td>
+                            <td>保存用户设置</td>
+                            <td>30天</td>
+                        </tr>
+                        <tr>
+                            <td>analytics_tracking</td>
+                            <td>分析</td>
+                            <td>网站使用分析</td>
+                            <td>2年</td>
+                        </tr>
+                        <tr>
+                            <td>theme_choice</td>
+                            <td>功能</td>
+                            <td>记住主题选择</td>
+                            <td>1年</td>
+                        </tr>
+                        <tr>
+                            <td>security_token</td>
+                            <td>必要</td>
+                            <td>CSRF保护</td>
+                            <td>会话结束</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Third Party Cookies -->
+            <section class="legal-section">
+                <h2>5. 第三方Cookie</h2>
+                
+                <p>我们的网站可能包含来自第三方服务的Cookie，包括：</p>
+                
+                <h3>5.1 分析服务</h3>
+                <ul>
+                    <li><strong>Google Analytics：</strong>网站流量和使用分析</li>
+                    <li><strong>统计服务：</strong>访问者行为分析</li>
+                </ul>
+                
+                <h3>5.2 社交媒体</h3>
+                <ul>
+                    <li><strong>社交媒体插件：</strong>分享和互动功能</li>
+                    <li><strong>嵌入内容：</strong>来自社交平台的内容</li>
+                </ul>
+                
+                <h3>5.3 内容分发</h3>
+                <ul>
+                    <li><strong>CDN服务：</strong>快速内容加载</li>
+                    <li><strong>字体服务：</strong>网页字体加载</li>
+                </ul>
+                
+                <div class="info-box">
+                    <p>第三方Cookie由相应的第三方控制。我们建议您查看这些第三方的隐私政策以了解他们如何使用Cookie。</p>
+                </div>
+            </section>
+
+            <!-- Cookie Management -->
+            <section class="legal-section">
+                <h2>6. 管理Cookie</h2>
+                
+                <h3>6.1 浏览器设置</h3>
+                <p>您可以通过浏览器设置控制Cookie：</p>
+                
+                <ul>
+                    <li><strong>Chrome：</strong>设置 > 隐私和安全 > Cookie及其他网站数据</li>
+                    <li><strong>Firefox：</strong>选项 > 隐私与安全 > Cookie和网站数据</li>
+                    <li><strong>Safari：</strong>偏好设置 > 隐私 > Cookie和网站数据</li>
+                    <li><strong>Edge：</strong>设置 > Cookie和网站权限</li>
+                </ul>
+                
+                <h3>6.2 Cookie选择</h3>
+                <p>您可以选择：</p>
+                <ul>
+                    <li>接受所有Cookie</li>
+                    <li>拒绝非必要Cookie</li>
+                    <li>自定义Cookie设置</li>
+                    <li>删除现有Cookie</li>
+                </ul>
+                
+                <h3>6.3 影响说明</h3>
+                <div class="highlight-box">
+                    <p>请注意，禁用某些Cookie可能会影响网站的功能和您的用户体验。必要Cookie无法禁用，因为它们对网站运行至关重要。</p>
+                </div>
+            </section>
+
+            <!-- Cookie Settings -->
+            <div class="settings-box">
+                <h3>🍪 Cookie设置</h3>
+                <p>您可以随时调整您的Cookie偏好设置。点击下面的按钮来管理您的Cookie选择：</p>
+                <div class="cookie-controls">
+                    <button class="cookie-btn" onclick="acceptAllCookies()">接受所有Cookie</button>
+                    <button class="cookie-btn secondary" onclick="showCookieSettings()">自定义设置</button>
+                    <button class="cookie-btn secondary" onclick="rejectNonEssential()">仅必要Cookie</button>
+                </div>
+            </div>
+
+            <!-- Your Rights -->
+            <section class="legal-section">
+                <h2>7. 您的权利</h2>
+                
+                <p>关于Cookie，您拥有以下权利：</p>
+                
+                <ul>
+                    <li><strong>知情权：</strong>了解我们使用哪些Cookie以及用途</li>
+                    <li><strong>选择权：</strong>选择接受或拒绝非必要Cookie</li>
+                    <li><strong>访问权：</strong>了解存储在您设备上的Cookie信息</li>
+                    <li><strong>删除权：</strong>随时删除Cookie</li>
+                    <li><strong>撤回权：</strong>撤回之前给予的Cookie同意</li>
+                    <li><strong>投诉权：</strong>向相关监管机构投诉</li>
+                </ul>
+                
+                <h3>7.1 行使权利</h3>
+                <p>要行使这些权利，您可以：</p>
+                <ul>
+                    <li>使用浏览器的Cookie管理功能</li>
+                    <li>使用我们的Cookie设置工具</li>
+                    <li>联系我们的支持团队</li>
+                    <li>查看我们的隐私政策</li>
+                </ul>
+            </section>
+
+            <!-- Updates -->
+            <section class="legal-section">
+                <h2>8. 政策更新</h2>
+                
+                <p>我们可能会定期更新此Cookie政策，以反映：</p>
+                
+                <ul>
+                    <li>新Cookie技术的使用</li>
+                    <li>法律法规的变化</li>
+                    <li>网站功能的更新</li>
+                    <li>用户反馈和建议</li>
+                </ul>
+                
+                <p>重大变更将通过以下方式通知您：</p>
+                <ul>
+                    <li>网站上的显著通知</li>
+                    <li>电子邮件通知（如适用）</li>
+                    <li>Cookie横幅更新</li>
+                    <li>隐私政策更新通知</li>
+                </ul>
+                
+                <div class="highlight-box">
+                    <p>我们建议您定期查看此政策以了解我们如何使用Cookie的最新信息。</p>
+                </div>
+            </section>
+
+            <!-- Contact -->
+            <div class="contact-box">
+                <h3>Cookie相关问题？</h3>
+                <p>如果您对我们的Cookie使用有任何疑问或需要帮助管理您的Cookie设置，请联系我们：</p>
+                <a href="mailto:privacy@gagrecipe.net" class="contact-email">privacy@gagrecipe.net</a>
+                <p style="margin-top: var(--space-lg); margin-bottom: 0;">我们致力于透明地使用Cookie，并尊重您的隐私选择。</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>GAG Recipe</h3>
+                <p>Your ultimate guide to mastering every recipe in Grow a Garden. From simple salads to legendary burgers, we help you unlock every cooking secret in this popular Roblox game.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="/recipes/">All Recipes</a></li>
+                    <li><a href="/quests/">Cooking Quests</a></li>
+                    <li><a href="/calculator/">Recipe Calculator</a></li>
+                    <li><a href="/guides/">Cooking Guides</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul class="footer-links">
+                    <li><a href="/legal/">法律条款</a></li>
+                    <li><a href="/legal/privacy-policy.html">隐私政策</a></li>
+                    <li><a href="/legal/terms-of-service.html">服务条款</a></li>
+                    <li><a href="/legal/disclaimer.html">免责声明</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Game Resources</h3>
+                <ul class="footer-links">
+                    <li><a href="/ingredients/">Ingredient Guide</a></li>
+                    <li><a href="/rewards/">Cooking Rewards</a></li>
+                    <li><a href="/pets/">Pet Feeding Guide</a></li>
+                    <li><a href="/tips/">Pro Tips</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 GAG Recipe. All rights reserved. Not affiliated with Roblox Corporation.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../assets/js/main.js"></script>
+    <script>
+        // Cookie Management Functions
+        function acceptAllCookies() {
+            localStorage.setItem('cookieConsent', 'all');
+            alert('已接受所有Cookie设置');
+        }
+        
+        function rejectNonEssential() {
+            localStorage.setItem('cookieConsent', 'essential');
+            alert('已设置为仅接受必要Cookie');
+        }
+        
+        function showCookieSettings() {
+            alert('Cookie自定义设置功能将在未来版本中提供');
+        }
+    </script>
+</body>
+</html>

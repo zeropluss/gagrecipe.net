@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#2E8B57"/>
+  
+  <!-- Gradient Overlay -->
+  <defs>
+    <linearGradient id="ogGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2E8B57;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#228B22;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogGradient)"/>
+  
+  <!-- Logo Area -->
+  <circle cx="200" cy="315" r="100" fill="white" opacity="0.9"/>
+  
+  <!-- Chef Hat in Logo -->
+  <ellipse cx="200" cy="280" rx="30" ry="20" fill="#2E8B57"/>
+  <rect x="180" y="280" width="40" height="12" fill="#2E8B57"/>
+  
+  <!-- Cooking Pot in Logo -->
+  <ellipse cx="200" cy="350" rx="35" ry="12" fill="#4A4A4A"/>
+  <rect x="165" y="338" width="70" height="24" fill="#5A5A5A" rx="4"/>
+  
+  <!-- Main Text -->
+  <text x="400" y="280" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="white">GAG Recipe</text>
+  <text x="400" y="330" font-family="Arial, sans-serif" font-size="36" fill="white" opacity="0.9">Complete Grow a Garden Cooking Guide</text>
+  <text x="400" y="370" font-family="Arial, sans-serif" font-size="28" fill="white" opacity="0.8">Master all 11 recipes • Cooking guides • Quest strategies</text>
+  
+  <!-- Recipe Icons -->
+  <!-- Burger -->
+  <circle cx="950" cy="200" r="40" fill="#FF6347" opacity="0.8"/>
+  <text x="950" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" fill="white">🍔</text>
+  
+  <!-- Pizza -->
+  <circle cx="1050" cy="250" r="35" fill="#FFD700" opacity="0.8"/>
+  <text x="1050" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="35" fill="white">🍕</text>
+  
+  <!-- Ice Cream -->
+  <circle cx="1000" cy="350" r="38" fill="#87CEEB" opacity="0.8"/>
+  <text x="1000" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" fill="white">🍦</text>
+  
+  <!-- Sushi -->
+  <circle cx="900" cy="400" r="36" fill="#32CD32" opacity="0.8"/>
+  <text x="900" y="410" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="white">🍣</text>
+  
+  <!-- Bottom Stats -->
+  <rect x="400" y="450" width="600" height="120" fill="white" opacity="0.1" rx="10"/>
+  <text x="500" y="490" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="white">11 Recipes</text>
+  <text x="500" y="515" font-family="Arial, sans-serif" font-size="18" fill="white">Complete Database</text>
+  
+  <text x="650" y="490" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="white">30+ Ingredients</text>
+  <text x="650" y="515" font-family="Arial, sans-serif" font-size="18" fill="white">Cooking Materials</text>
+  
+  <text x="800" y="490" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="white">6 Rarity Levels</text>
+  <text x="800" y="515" font-family="Arial, sans-serif" font-size="18" fill="white">Recipe Variants</text>
+  
+  <text x="500" y="550" font-family="Arial, sans-serif" font-size="20" fill="white">🎮 gagrecipe.net - Your Ultimate GAG Recipe Guide</text>
+</svg>
